@@ -1,0 +1,7 @@
+print("hello world")
+print("delliganesh")
+name=input("enter the name")
+print(name)
+num1=int(input("enter 1st number"))
+num2=int(input("enter 2nd number"))
+print("total of both is ",num1+num2)
